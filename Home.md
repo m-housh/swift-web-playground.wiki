@@ -51,10 +51,6 @@
 
 # Global Functions
 
-  - [pathParam(*:​*:​)](./pathParam\(____\)):
-    A convenience for parsing a path parameter then chaining to a router.
-  - [pathParam(*:​*:​)](./pathParam\(____\)):
-    A convenience for parsing a path parameter then chaining to a router.
   - [bootstrap(eventLoopGroup:​)](./bootstrap\(eventLoopGroup_\)):
     Responsible for loading the server environment and dependencies prior to the server starting.
   - [router(pathPrefix:​decoder:​encoder:​)](./router\(pathPrefix_decoder_encoder_\)):

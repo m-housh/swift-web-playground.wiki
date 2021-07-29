@@ -30,7 +30,6 @@
 <summary>Global Functions</summary>
 
   - [bootstrap(eventLoopGroup:)](./bootstrap\(eventLoopGroup_\))
-  - [pathParam(\_:\_:)](./pathParam\(____\))
   - [router(pathPrefix:decoder:encoder:)](./router\(pathPrefix_decoder_encoder_\))
   - [siteMiddleware(environment:logger:)](./siteMiddleware\(environment_logger_\))
 
