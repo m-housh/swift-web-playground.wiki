@@ -62,6 +62,19 @@ Shutdown the database connection.
 public var shutdown: () -> EitherIO<Error, Void>
 ```
 
+### `failing`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static let failing 
+```
+
+</dd>
+</dl>
+
 ## Methods
 
 ### `live(pool:)`

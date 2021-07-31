@@ -30,6 +30,7 @@
     Represents environment variables for the server environment.  These are loaded from the shell environment and / or an
     `.playground-env` file located in the root directory of the application.  And also includes defaults if no values are found in either of
     those locations.
+  - [EitherIO.FailingError](./EitherIO_FailingError)
   - [ApiError](./ApiError):
     Represents errors that are thrown from the api. By wrapping an error that was thrown
     and allowing it to be codable to be sent for debugging.

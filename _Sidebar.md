@@ -18,6 +18,7 @@
   - [DatabaseClient.UserFavoriteClient.InsertRequest](./DatabaseClient.UserFavoriteClient.InsertRequest)
   - [DatabaseClient.UserFavoriteClient.UpdateRequest](./DatabaseClient.UserFavoriteClient.UpdateRequest)
   - [DatabaseCrud](./DatabaseCrud)
+  - [EitherIO.FailingError](./EitherIO.FailingError)
   - [EnvVars](./EnvVars)
   - [EnvVars.AppEnv](./EnvVars.AppEnv)
   - [ServerEnvironment](./ServerEnvironment)

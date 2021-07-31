@@ -52,3 +52,16 @@ The router that knows how to parse incoming requests to types that we can work w
 ``` swift
 public var router: Router<ApiRoute>
 ```
+
+### `failing`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static let failing 
+```
+
+</dd>
+</dl>
