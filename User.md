@@ -42,3 +42,42 @@ The user's name.
 ``` swift
 public var name: String
 ```
+
+### `blob`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static let blob 
+```
+
+</dd>
+</dl>
+
+### `blobJr`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static let blobJr 
+```
+
+</dd>
+</dl>
+
+### `blobSr`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static let blobSr 
+```
+
+</dd>
+</dl>

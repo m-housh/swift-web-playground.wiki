@@ -69,3 +69,16 @@ The port the application is running on.
 ``` swift
 public var port: String
 ```
+
+### `testing`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static let testing 
+```
+
+</dd>
+</dl>

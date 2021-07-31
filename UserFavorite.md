@@ -55,3 +55,44 @@ A description of the favorite.
 ``` swift
 public var description: String
 ```
+
+## Methods
+
+### `pizza(userId:)`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static func pizza(userId: User.ID) -> UserFavorite 
+```
+
+</dd>
+</dl>
+
+### `tacos(userId:)`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static func tacos(userId: User.ID) -> UserFavorite 
+```
+
+</dd>
+</dl>
+
+### `coffee(userId:)`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static func coffee(userId: User.ID) -> UserFavorite 
+```
+
+</dd>
+</dl>

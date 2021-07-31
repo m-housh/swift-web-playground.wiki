@@ -70,3 +70,21 @@ public let message: String
 ``` swift
 public var errorDescription: String? 
 ```
+
+## Methods
+
+### `testing(file:line:)`
+
+<dl>
+<dt><code>DEBUG</code></dt>
+<dd>
+
+``` swift
+public static func testing(
+    file: StaticString = #fileID,
+    line: UInt = #line
+  ) -> Self 
+```
+
+</dd>
+</dl>
